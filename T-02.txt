@@ -1,0 +1,11 @@
+Card Serial: T-02
+
+User Story:
+As an Employee
+I want to add a new product with its name, price and quantity
+So that the stock list stays up to date
+
+Acceptance Criteria:
+1. Employee can enter the product name, price and quantity in the add product form.
+2. Clicking Save adds the product to the product list.
+3. Saving with an empty field shows an error message.
